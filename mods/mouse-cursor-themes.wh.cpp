@@ -2,9 +2,9 @@
 // @id              mouse-cursor-themes
 // @name            Mouse Cursor Themes
 // @name:tr-TR      Fare İmleci Temaları
-// @description     Replaces the Windows mouse cursors with built-in themes (neon, classic, sunset, ocean, gold, rainbow and more) that are drawn by the mod itself, including animated busy cursors and several pointer shapes (arrow, triangle, diamond, dot and more)
-// @description:tr-TR Windows fare imleçlerini modun kendi çizdiği hazır temalarla (neon, klasik, gün batımı, okyanus, altın, gökkuşağı ve daha fazlası) değiştirir; animasyonlu meşgul imleçleri ve birkaç farklı işaretçi şekli (ok, üçgen, elmas, nokta ve daha fazlası) de dahildir
-// @version         1.0
+// @description     Replaces Windows mouse cursors with built-in themes (neon, classic, sunset, ocean, gold, rainbow and more), including static busy cursors and several pointer shapes (arrow, triangle, diamond, dot and more)
+// @description:tr-TR Windows fare imleçlerini modun kendi çizdiği hazır temalarla (neon, klasik, gün batımı, okyanus, altın, gökkuşağı ve daha fazlası) değiştirir; statik meşgul imleçleri ve birkaç farklı işaretçi şekli (ok, üçgen, elmas, nokta ve daha fazlası) de dahildir
+// @version         1.2
 // @author          DahaSakinOlamazdim
 // @github          https://github.com/DahaSakinOlamazdim
 // @include         windhawk.exe
@@ -49,6 +49,11 @@ program that uses the standard Windows cursors.
 - **Candy**: Pink to sky blue gradient with a white outline.
 - **Midnight**: Dark navy cursor with a golden outline and glow.
 - **Ghost**: Only an outline, the inside is transparent.
+- **Cyberpunk Neon**: Deep violet fill with electric cyan and magenta accents.
+- **Frosted Glass**: Soft translucent ice-white fill with a cool blue edge.
+- **Graphite**: Minimal matte charcoal with a restrained silver outline.
+- **Holographic**: Iridescent cyan, violet and rose gradient with a luminous edge.
+- **Synthwave**: Retro purple-to-magenta gradient with a vivid sunset glow.
 - **Custom**: Pick your own fill, outline and glow colors.
 
 ## Pointer shapes
@@ -67,20 +72,27 @@ Shapes marked "tip" click with their tip, the others click at their center.
 - **Star / Sparkle / Heart**: Decorative shapes.
 
 ## Cursors that are replaced
-Normal arrow, text (I-beam), link (hand), busy (animated), working in
-background (animated), precision cross, up arrow, all resize cursors, move,
+Normal arrow, text (I-beam), link (hand), busy (static hourglass),
+working in background (static arrow + hourglass), precision cross, up arrow, all resize cursors, move,
 unavailable (forbidden) and help.
 
 ## Settings
 - Theme
 - Pointer shape: Shape of the main pointer (see above).
 - Cursor size (%): 100 matches the original Windows cursor size.
+- Horizontal offset (px): Moves the cursor artwork left or right (-20 to +20; positive values move it right).
+- Vertical offset (px): Moves the cursor artwork up or down (-20 to +20; positive values move it down).
 - Glow (%): Makes the glow of the themes weaker or stronger (0 turns it off).
 - Outline thickness (%): Makes the outline of the cursor thinner or thicker. A thicker outline is easier to see.
 - Crisp edges: Draws sharper, less blurry cursor edges.
 - Contrast edge: Adds a thin dark or light line around the outline, so the cursor stays clearly visible on any background.
-- Animated busy cursors: Turns the spinning busy cursors on or off.
 - Custom colors: Used only when the "Custom" theme is selected (format: #RRGGBB).
+
+## Changes
+### Version 1.2
+- Added horizontal and vertical cursor artwork offsets, adjustable from -20 to +20 pixels.
+- The offsets move only the rendered artwork; the actual Windows click hotspot remains unchanged.
+- Both offsets default to 0, preserving the previous appearance.
 
 ## Notes
 - The cursor size follows the Windows pointer size setting (Settings >
@@ -127,11 +139,16 @@ programda çalışır.
 - **Şeker**: Pembeden gök mavisine geçişli, beyaz çerçeveli.
 - **Gece Yarısı**: Koyu lacivert, altın sarısı çerçeveli ve parıltılı.
 - **Hayalet**: Sadece çerçeve, içi şeffaf.
+- **Cyberpunk Neon**: Elektrik mavisi ve macenta vurgulara sahip koyu mor dolgu.
+- **Buzlu Cam**: Soğuk mavi kenarlı, yarı saydam buz beyazı dolgu.
+- **Grafit**: Sade mat antrasit ve ölçülü gümüş çerçeve.
+- **Holografik**: Işıltılı kenarlı, yanardöner turkuaz, mor ve gül kurusu geçişi.
+- **Synthwave**: Canlı gün batımı parıltılı, retro mor-macenta geçişi.
 - **Özel**: Dolgu, çerçeve ve parıltı renklerini kendiniz seçersiniz.
 
 ## İşaretçi şekilleri
-Ana işaretçinin şekli temadan bağımsız olarak değiştirilebilir. Aynı şekil,
-meşgul (arka planda çalışıyor) ve yardım imleçlerinde de kullanılır.
+Ana işaretçinin şekli temadan bağımsız olarak değiştirilebilir. Seçilen şekil,
+arka planda çalışıyor imlecinin ok kısmında ve yardım imlecinde de kullanılır.
 "uç" yazan şekiller uç noktalarıyla, diğerleri merkezleriyle tıklar.
 
 - **Klasik ok**: Standart Windows oku (uç).
@@ -145,20 +162,27 @@ meşgul (arka planda çalışıyor) ve yardım imleçlerinde de kullanılır.
 - **Yıldız / Parıltı / Kalp**: Süslü şekiller.
 
 ## Değiştirilen imleçler
-Normal ok, metin (I imleci), bağlantı (el), meşgul (animasyonlu), arka planda
-çalışıyor (animasyonlu), hassas artı, yukarı ok, tüm boyutlandırma imleçleri,
+Normal ok, metin (I imleci), bağlantı (el), meşgul (sabit kum saati),
+arka planda çalışıyor (sabit ok + kum saati), hassas artı, yukarı ok, tüm boyutlandırma imleçleri,
 taşıma, kullanılamaz (yasak) ve yardım.
 
 ## Ayarlar
 - Tema
 - İşaretçi şekli: Ana işaretçinin şekli (yukarıya bakın).
 - İmleç boyutu (%): 100, orijinal Windows imleç boyutuna denk gelir.
+- Yatay konum ayarı (px): İmleç çizimini sola veya sağa kaydırır (-20 ile +20; pozitif değerler sağa kaydırır).
+- Dikey konum ayarı (px): İmleç çizimini yukarı veya aşağı kaydırır (-20 ile +20; pozitif değerler aşağı kaydırır).
 - Parıltı (%): Temaların parıltısını azaltır veya artırır (0 kapatır).
 - Çerçeve kalınlığı (%): İmlecin çerçevesini inceltir veya kalınlaştırır. Kalın çerçeve imleci daha kolay görünür yapar.
 - Keskin kenarlar: İmleç kenarlarını daha keskin, daha az bulanık çizer.
 - Kontrast kenarı: Çerçevenin etrafına ince bir koyu veya açık çizgi ekler; böylece imleç her arka planda net görünür.
-- Animasyonlu meşgul imleçleri: Dönen meşgul imleçlerini açar veya kapatır.
 - Özel renkler: Sadece "Özel" tema seçiliyse kullanılır (biçim: #RRGGBB).
+
+## Değişiklikler
+### Sürüm 1.2
+- İmleç çizimini yatay ve dikey yönde -20 ile +20 piksel arasında kaydırma ayarları eklendi.
+- Ayarlar yalnızca çizilen görseli kaydırır; Windows'un gerçek tıklama noktası (hotspot) değişmez.
+- Her iki ayarın varsayılan değeri 0'dır; önceki görünüm korunur.
 
 ## Notlar
 - İmleç boyutu Windows'un işaretçi boyutu ayarını izler (Ayarlar > Erişilebilirlik >
@@ -200,6 +224,11 @@ taşıma, kullanılamaz (yasak) ve yardım.
   - candy: Candy
   - midnight: Midnight
   - ghost: Ghost (outline only)
+  - cyberpunk_neon: Cyberpunk Neon
+  - frosted_glass: Frosted Glass
+  - graphite: Graphite
+  - holographic: Holographic
+  - synthwave: Synthwave
   - custom: Custom (use the colors below)
   $options:tr-TR:
   - classic_white: Klasik Beyaz
@@ -221,6 +250,11 @@ taşıma, kullanılamaz (yasak) ve yardım.
   - candy: Şeker
   - midnight: Gece Yarısı
   - ghost: Hayalet (sadece çerçeve)
+  - cyberpunk_neon: Cyberpunk Neon
+  - frosted_glass: Buzlu Cam
+  - graphite: Grafit
+  - holographic: Holografik
+  - synthwave: Synthwave
   - custom: Özel (aşağıdaki renkleri kullanır)
 - arrowStyle: classic
   $name: Pointer shape
@@ -262,6 +296,16 @@ taşıma, kullanılamaz (yasak) ve yardım.
   $name:tr-TR: İmleç boyutu (%)
   $description: 100 matches the size of the original Windows cursors. The Windows pointer size setting is applied on top of this.
   $description:tr-TR: 100, orijinal Windows imleçlerinin boyutuna denk gelir. Windows'un işaretçi boyutu ayarı bunun üzerine uygulanır.
+- offsetX: 0
+  $name: Horizontal offset (px)
+  $name:tr-TR: Yatay konum ayarı (px)
+  $description: Moves the cursor artwork left or right. Allowed range is -20 to 20; positive values move it right.
+  $description:tr-TR: İmleç çizimini sola veya sağa kaydırır. İzin verilen aralık -20 ile 20 arasındadır; pozitif değerler sağa kaydırır.
+- offsetY: 0
+  $name: Vertical offset (px)
+  $name:tr-TR: Dikey konum ayarı (px)
+  $description: Moves the cursor artwork up or down. Allowed range is -20 to 20; positive values move it down.
+  $description:tr-TR: İmleç çizimini yukarı veya aşağı kaydırır. İzin verilen aralık -20 ile 20 arasındadır; pozitif değerler aşağı kaydırır.
 - glow: 100
   $name: Glow (%)
   $name:tr-TR: Parıltı (%)
@@ -282,11 +326,6 @@ taşıma, kullanılamaz (yasak) ve yardım.
   $name:tr-TR: Kontrast kenarı
   $description: Adds a thin dark or light line around the outline, so the cursor stays clearly visible on any background.
   $description:tr-TR: Çerçevenin etrafına ince bir koyu veya açık çizgi ekler; böylece imleç her arka planda net görünür.
-- animateBusy: true
-  $name: Animated busy cursors
-  $name:tr-TR: Animasyonlu meşgul imleçleri
-  $description: Turns the spinning busy and working-in-background cursors on or off.
-  $description:tr-TR: Dönen meşgul ve arka planda çalışıyor imleçlerini açar veya kapatır.
 - customFill: "#ffffff"
   $name: Custom theme - fill color
   $name:tr-TR: Özel tema - dolgu rengi
@@ -380,13 +419,22 @@ static const Theme kThemes[] = {
      1.2f, 0.45f, 2.5f, 1.0f, false},
     {L"ghost", {255, 255, 255}, {255, 255, 255}, {255, 255, 255}, {0, 0, 0},
      1.5f, 0.70f, 2.0f, 0.0f, false},
+    {L"cyberpunk_neon", {42, 20, 86}, {18, 12, 42}, {0, 235, 255},
+     {255, 35, 180}, 1.25f, 0.72f, 2.8f, 1.0f, false},
+    {L"frosted_glass", {235, 248, 255}, {175, 210, 232}, {75, 145, 185},
+     {115, 205, 255}, 1.15f, 0.28f, 2.3f, 0.82f, false},
+    {L"graphite", {105, 112, 124}, {38, 42, 50}, {220, 225, 232},
+     {145, 160, 180}, 1.35f, 0.16f, 2.1f, 1.0f, false},
+    {L"holographic", {80, 245, 235}, {220, 125, 245}, {65, 45, 115},
+     {255, 125, 210}, 1.2f, 0.48f, 2.6f, 1.0f, false},
+    {L"synthwave", {115, 45, 210}, {255, 65, 145}, {35, 12, 65},
+     {255, 95, 125}, 1.25f, 0.58f, 2.7f, 1.0f, false},
     {L"custom", {255, 255, 255}, {255, 255, 255}, {0, 0, 0}, {0, 170, 255},
      1.3f, 0.60f, 2.6f, 1.0f, false},
 };
 
 static Theme g_theme = kThemes[2];
 static int g_glowPct = 100;
-static bool g_animBusy = true;
 static int g_outlinePct = 100;       // çerçeve kalınlığı (%)
 static bool g_crisp = true;          // keskin kenarlar
 static bool g_contrastEdge = true;   // çerçevenin dışında ince kontrast çizgisi
@@ -416,6 +464,8 @@ static const wchar_t* kArrowStyles[AS_COUNT] = {
     L"ring",    L"target",  L"star",     L"sparkle", L"heart"};
 static int g_arrowStyle = AS_CLASSIC;
 static float g_scale = 1.0f;  // 1.0 = orijinal Windows imleç boyutu
+static int g_offsetX = 0;  // Horizontal artwork offset in output pixels.
+static int g_offsetY = 0;  // Vertical artwork offset in output pixels.
 
 static Col ParseHex(PCWSTR name, Col def) {
     Col c = def;
@@ -454,8 +504,9 @@ static void LoadSettings() {
     g_theme = T;
 
     g_glowPct = std::clamp(Wh_GetIntSetting(L"glow"), 0, 200);
-    g_animBusy = Wh_GetIntSetting(L"animateBusy") != 0;
     g_scale = std::clamp(Wh_GetIntSetting(L"cursorScale"), 50, 200) / 100.0f;
+    g_offsetX = std::clamp(Wh_GetIntSetting(L"offsetX"), -20, 20);
+    g_offsetY = std::clamp(Wh_GetIntSetting(L"offsetY"), -20, 20);
     g_outlinePct = std::clamp(Wh_GetIntSetting(L"outlineThickness"), 50, 250);
     g_crisp = Wh_GetIntSetting(L"crispEdges") != 0;
     g_contrastEdge = Wh_GetIntSetting(L"contrastEdge") != 0;
@@ -614,25 +665,24 @@ enum Kind {
 struct CurDef {
     const wchar_t* valueName;
     int kind;
-    bool animated;
     UINT ocr;  // OCR_* kimliği (yedek yöntem için)
 };
 
 static const CurDef kDefs[] = {
-    {L"Arrow", K_ARROW, false, 32512},
-    {L"IBeam", K_IBEAM, false, 32513},
-    {L"Wait", K_WAIT, true, 32514},
-    {L"Crosshair", K_CROSS, false, 32515},
-    {L"UpArrow", K_UP, false, 32516},
-    {L"SizeNWSE", K_SIZENWSE, false, 32642},
-    {L"SizeNESW", K_SIZENESW, false, 32643},
-    {L"SizeWE", K_SIZEWE, false, 32644},
-    {L"SizeNS", K_SIZENS, false, 32645},
-    {L"SizeAll", K_SIZEALL, false, 32646},
-    {L"No", K_NO, false, 32648},
-    {L"Hand", K_HAND, false, 32649},
-    {L"AppStarting", K_APPSTART, true, 32650},
-    {L"Help", K_HELP, false, 32651},
+    {L"Arrow", K_ARROW, 32512},
+    {L"IBeam", K_IBEAM, 32513},
+    {L"Wait", K_WAIT, 32514},
+    {L"Crosshair", K_CROSS, 32515},
+    {L"UpArrow", K_UP, 32516},
+    {L"SizeNWSE", K_SIZENWSE, 32642},
+    {L"SizeNESW", K_SIZENESW, 32643},
+    {L"SizeWE", K_SIZEWE, 32644},
+    {L"SizeNS", K_SIZENS, 32645},
+    {L"SizeAll", K_SIZEALL, 32646},
+    {L"No", K_NO, 32648},
+    {L"Hand", K_HAND, 32649},
+    {L"AppStarting", K_APPSTART, 32650},
+    {L"Help", K_HELP, 32651},
 };
 
 static void AddClassicArrow(Shape& s, float ox, float oy) {
@@ -776,6 +826,31 @@ static void AddDoubleArrow(Shape& s, float ang) {
     AddPoly(s, {R(16, 28.5f), R(11.3f, 22), R(20.7f, 22)});
 }
 
+// The Windows "Working in Background" cursor is specifically an arrow with
+// an hourglass. Draw the hourglass as part of the same themed cursor image.
+static void AddHourglass(Shape& s, float x, float y, float w, float h,
+                         float phase, float lineWidth) {
+    const float cx = x + w * 0.5f;
+    const float cy = y + h * 0.5f;
+    AddCap(s, x, y, x + w, y, lineWidth);
+    AddCap(s, x, y + h, x + w, y + h, lineWidth);
+    AddCap(s, x + 0.8f, y + 0.8f, cx, cy, lineWidth);
+    AddCap(s, x + w - 0.8f, y + 0.8f, cx, cy, lineWidth);
+    AddCap(s, cx, cy, x + 0.8f, y + h - 0.8f, lineWidth);
+    AddCap(s, cx, cy, x + w - 0.8f, y + h - 0.8f, lineWidth);
+
+    // The upper sand drains while the lower pile grows.
+    const float p = Clamp01(phase);
+    const float topHalf = (w * 0.5f - 1.5f) * (1.0f - p);
+    AddPoly(s, {{cx - topHalf, y + 1.7f},
+                {cx + topHalf, y + 1.7f},
+                {cx, cy - 0.9f}});
+    const float bottomApex = cy + (h * 0.5f - 2.0f) * p;
+    AddPoly(s, {{cx, bottomApex},
+                {x + 1.7f, y + h - 1.7f},
+                {x + w - 1.7f, y + h - 1.7f}});
+}
+
 static void BuildShape(int kind, float phase, Shape& s, float& hx, float& hy) {
     const float PI = 3.14159265f;
     hx = 16;
@@ -789,11 +864,10 @@ static void BuildShape(int kind, float phase, Shape& s, float& hx, float& hy) {
             AddCap(s, 12.5f, 6, 19.5f, 6, 1.1f);
             AddCap(s, 12.5f, 26, 19.5f, 26, 1.1f);
             break;
-        case K_WAIT: {
-            float a0 = phase * 2 * PI;
-            AddArc(s, 16, 16, 9, a0, a0 + 1.5f * PI, 2.2f, 16);
+        case K_WAIT:
+            // OCR_WAIT is the standalone busy/hourglass cursor.
+            AddHourglass(s, 9.0f, 5.0f, 14.0f, 22.0f, phase, 1.25f);
             break;
-        }
         case K_CROSS:
             AddCap(s, 16, 5, 16, 27, 1.0f);
             AddCap(s, 5, 16, 27, 16, 1.0f);
@@ -845,9 +919,10 @@ static void BuildShape(int kind, float phase, Shape& s, float& hx, float& hy) {
             hy = 4;
             break;
         case K_APPSTART: {
+            // OCR_APPSTARTING is the Windows arrow-plus-hourglass cursor,
+            // not the standalone hourglass and not a spinning ring.
             AddArrow(s, 3, 3, hx, hy);
-            float a0 = phase * 2 * PI;
-            AddArc(s, 23, 23, 4.2f, a0, a0 + 1.5f * PI, 1.3f, 12);
+            AddHourglass(s, 20.0f, 18.5f, 9.0f, 11.0f, phase, 0.85f);
             break;
         }
         case K_HELP: {
@@ -862,7 +937,7 @@ static void BuildShape(int kind, float phase, Shape& s, float& hx, float& hy) {
 }
 
 // ---------------------------------------------------------------------------
-// Çizim (straight BGRA, N x N)
+// Çizim (premultiplied-alpha BGRA, N x N)
 // ---------------------------------------------------------------------------
 
 // Şeklin dikey sınırları (renk geçişi için).
@@ -934,7 +1009,10 @@ static void RenderPixels(int kind, float phase, int N,
     out.assign((size_t)N * N, 0);
     for (int y = 0; y < N; y++) {
         for (int x = 0; x < N; x++) {
-            float qx = (x + 0.5f) / k, qy = (y + 0.5f) / k;
+            // Shift only the rendered artwork. Keep the .cur hotspot unchanged.
+            // Positive X moves the artwork right; positive Y moves it down.
+            float qx = (x + 0.5f - g_offsetX) / k;
+            float qy = (y + 0.5f - g_offsetY) / k;
             float ux = hxu + (qx - hxu) / S, uy = hyu + (qy - hyu) / S;
             float sd = 1e9f;
             for (const Prim& p : shape) sd = fminf(sd, PrimSD(p, ux, uy));
@@ -976,14 +1054,18 @@ static void RenderPixels(int kind, float phase, int N,
             over(T.outline, ringCov);
             over(fc, fillCov * T.fillAlpha);
 
-            out[(size_t)y * N + x] = (Cl8(A * 255) << 24) | (Cl8(R) << 16) |
-                                     (Cl8(G) << 8) | Cl8(B);
+            // Windows expects premultiplied alpha in 32-bit cursor images.
+            // Store RGB multiplied by alpha to prevent colored fringes/ghosting
+            // around partially transparent edge pixels.
+            out[(size_t)y * N + x] =
+                (Cl8(A * 255) << 24) | (Cl8(R * A) << 16) |
+                (Cl8(G * A) << 8) | Cl8(B * A);
         }
     }
 }
 
 // ---------------------------------------------------------------------------
-// .cur / .ani dosyası oluşturma
+// .cur dosyası oluşturma
 // ---------------------------------------------------------------------------
 
 static void Put16(std::vector<uint8_t>& v, uint32_t x) {
@@ -995,9 +1077,6 @@ static void Put32(std::vector<uint8_t>& v, uint32_t x) {
     for (int i = 0; i < 4; i++) v.push_back((uint8_t)((x >> (8 * i)) & 255));
 }
 
-static void PutTag(std::vector<uint8_t>& v, const char* tag) {
-    v.insert(v.end(), tag, tag + 4);
-}
 
 // Windows imleç boyutuna göre en uygun görüntüyü seçebilsin diye birkaç boyut.
 static const int kSizes[] = {32, 48, 64, 96, 128};
@@ -1066,43 +1145,6 @@ static std::vector<uint8_t> BuildCurFile(int kind, float phase) {
     return d;
 }
 
-// Animasyonlu imleç (.ani) dosyası içeriği.
-static std::vector<uint8_t> BuildAniFile(int kind) {
-    const int FRAMES = 16;
-
-    std::vector<uint8_t> list;
-    PutTag(list, "fram");
-    for (int i = 0; i < FRAMES; i++) {
-        std::vector<uint8_t> cur = BuildCurFile(kind, (float)i / FRAMES);
-        PutTag(list, "icon");
-        Put32(list, (uint32_t)cur.size());
-        list.insert(list.end(), cur.begin(), cur.end());
-        if (cur.size() & 1) list.push_back(0);
-    }
-
-    std::vector<uint8_t> body;
-    PutTag(body, "ACON");
-    PutTag(body, "anih");
-    Put32(body, 36);
-    Put32(body, 36);      // cbSize
-    Put32(body, FRAMES);  // cFrames
-    Put32(body, FRAMES);  // cSteps
-    Put32(body, 0);       // cx
-    Put32(body, 0);       // cy
-    Put32(body, 0);       // cBitCount
-    Put32(body, 0);       // cPlanes
-    Put32(body, 4);       // jifRate (4/60 sn)
-    Put32(body, 1);       // AF_ICON
-    PutTag(body, "LIST");
-    Put32(body, (uint32_t)list.size());
-    body.insert(body.end(), list.begin(), list.end());
-
-    std::vector<uint8_t> file;
-    PutTag(file, "RIFF");
-    Put32(file, (uint32_t)body.size());
-    file.insert(file.end(), body.begin(), body.end());
-    return file;
-}
 
 static bool WriteBytes(const std::wstring& path,
                        const std::vector<uint8_t>& data) {
@@ -1230,11 +1272,8 @@ static bool GenerateFiles() {
     int okCount = 0;
     for (int i = 0; i < total; i++) {
         const CurDef& d = kDefs[i];
-        bool anim = d.animated && g_animBusy;
-        std::vector<uint8_t> data =
-            anim ? BuildAniFile(d.kind) : BuildCurFile(d.kind, 0.0f);
-        std::wstring path =
-            g_dir + L"\\" + gen + d.valueName + (anim ? L".ani" : L".cur");
+        std::vector<uint8_t> data = BuildCurFile(d.kind, 0.0f);
+        std::wstring path = g_dir + L"\\" + gen + d.valueName + L".cur";
         if (!WriteBytes(path, data)) continue;
         paths[i] = path;
         okCount++;
@@ -1273,6 +1312,33 @@ static void ApplyCursors() {
     Wh_Log(L"Applied %d/%d cursors", n, total);
 }
 
+// Windows may restore its default Wait and AppStarting cursors shortly after
+// logon. Re-apply just these two cursors for a short startup window so that
+// late system initialization cannot permanently overwrite the mod.
+static void ApplyStartupSpecialCursors() {
+    const int indices[] = {2, 12};  // Wait (Busy), AppStarting (Working in Background)
+    int n = 0;
+    for (int index : indices) {
+        if (index >= (int)g_paths.size() || g_paths[index].empty()) continue;
+        HCURSOR h = LoadCursorFromFileW(g_paths[index].c_str());
+        if (!h) {
+            Wh_Log(L"Startup cursor load failed (%s): %lu",
+                   kDefs[index].valueName, GetLastError());
+            continue;
+        }
+        if (SetSystemCursor(h, kDefs[index].ocr)) {
+            n++;
+        } else {
+            Wh_Log(L"Startup SetSystemCursor failed (%s): %lu",
+                   kDefs[index].valueName, GetLastError());
+            DestroyCursor(h);
+        }
+    }
+    if (n > 0) SetModifiedFlag(true);
+    g_lastApply = GetTickCount64();
+    Wh_Log(L"Startup special cursors applied: %d/2", n);
+}
+
 static void ApplyTheme() {
     Wh_Log(L"Applying theme: %s", g_theme.id);
     if (!GenerateFiles()) return;
@@ -1294,6 +1360,8 @@ static HWND g_hwnd = nullptr;
 
 static const UINT WM_APP_SETTINGS = WM_APP + 1;
 static const UINT_PTR kReapplyTimer = 1;
+static const UINT_PTR kStartupReapplyTimer = 2;
+static int g_startupReapplyRemaining = 0;
 
 // Hidden top-level window (message-only windows don't receive broadcasts). It
 // notices when Windows reloads the pointer scheme, for example after the user
@@ -1316,6 +1384,12 @@ static LRESULT CALLBACK MsgWndProc(HWND h, UINT m, WPARAM w, LPARAM l) {
                 Wh_Log(L"The pointer scheme was reloaded, applying the theme "
                        L"again");
                 ApplyCursors();
+            } else if (w == kStartupReapplyTimer) {
+                ApplyStartupSpecialCursors();
+                if (--g_startupReapplyRemaining <= 0) {
+                    KillTimer(h, kStartupReapplyTimer);
+                    Wh_Log(L"Startup cursor reapply window completed");
+                }
             }
             return 0;
     }
@@ -1344,6 +1418,15 @@ static DWORD WINAPI Worker(LPVOID) {
     }
 
     ApplyTheme();
+
+    // Windows 11 can finish restoring its Wait and AppStarting system cursors
+    // after the tool mod has started. Retry for six seconds, without
+    // regenerating files or repeatedly touching the other cursor roles.
+    if (g_hwnd && g_paths.size() == ARRAYSIZE(kDefs)) {
+        g_startupReapplyRemaining = 8;
+        SetTimer(g_hwnd, kStartupReapplyTimer, 750, nullptr);
+    }
+
     if (g_readyEvent) SetEvent(g_readyEvent);
 
     for (;;) {
